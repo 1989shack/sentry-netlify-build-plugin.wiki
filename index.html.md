@@ -1,8 +1,8 @@
 `<!DocType html>
 <html>
 <head>
-     <link red= "stylesheet" href= "web.CSS">
-<title> RULAWJU INC </title>
+     <link red="stylesheet"href="web.CSS">
+<title>RULAWJU INC</title>
 </head>
 <body>
 <header>
