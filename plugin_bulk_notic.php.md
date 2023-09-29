@@ -1,4 +1,4 @@
-<?php
+'<?php
 /**
  * Bulk notices
  *
@@ -186,4 +186,4 @@
 	>
 	</div>
 
-</div>
+</div>'
