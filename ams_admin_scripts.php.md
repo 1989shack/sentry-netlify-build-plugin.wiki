@@ -1,4 +1,4 @@
-<?php
+'<?php
  /**
  * Plugin info.
  * @package    AppMySite
@@ -71,5 +71,5 @@ if ( !class_exists( 'AMS_Admin_Scripts' ) ) {
 			
 	}
 
-}
+}'
 
